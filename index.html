@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Space Chicken Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="info-bar">
+            <span id="score">Điểm: 0</span>
+            <span id="lives">Mạng: 3</span>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <button id="startButton">BẮT ĐẦU</button>
+        </div>
+
+        <div class="mobile-controls">
+            <div class="move-btns">
+                <button id="btnLeft" class="ctrl-btn">◀</button>
+                <button id="btnRight" class="ctrl-btn">▶</button>
+            </div>
+            <button id="btnShoot" class="shoot-btn">BẮN</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html> 
